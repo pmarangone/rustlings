@@ -1,0 +1,22 @@
+[package]
+name = "custom_rustlings_1"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+tower = { version = "0.4", features = ["util", "timeout"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[[test]]
+name = "01_dependency_injection"
+path = "exercises/01_dependency_injection.rs"
+
+[[test]]
+name = "02_tower_middleware"
+path = "exercises/02_tower_middleware.rs"
+
+[[test]]
+name = "03_result_tracking"
+path = "exercises/03_result_tracking.rs"
